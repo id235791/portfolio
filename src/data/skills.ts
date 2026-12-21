@@ -50,6 +50,8 @@ export const skillGroups: SkillGroup[] = [
       "RESTful API",
       "Server-to-Server API",
       "JWT 인증",
+      "Zendesk Apps Framework",
+      "Sunshine Conversations API",
       "Gemini API",
       "Ubi-Report",
       "Claude Code",

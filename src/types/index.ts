@@ -91,6 +91,9 @@ export interface Project {
   resumeChallenges?: number[];
   // 이력서(/pdf/resume)에 실을 results의 순번(0부터). 없으면 전부 싣는다. 포트폴리오 PDF와 웹에는 항상 전부 나온다.
   resumeResults?: number[];
+  // 이력서 전체 PDF(/pdf/resume)에 실을지 여부. 없으면 싣는다.
+  // 이력서는 쪽수(약 4쪽)를 지키기 위해 대표 프로젝트만 싣고, false로 둔 프로젝트는 웹과 포트폴리오 PDF에만 나온다.
+  inResumePdf?: boolean;
   results: string[];
   learnings: string[];
   links: ProjectLink[];

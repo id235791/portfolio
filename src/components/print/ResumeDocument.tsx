@@ -150,11 +150,14 @@ export default function ResumeDocument({ includeProjects }: { includeProjects: b
           <>
             <Section title="프로젝트">
               <div className="space-y-5">
-                {projects.map((project) => (
-                  <article key={project.slug}>
-                    <ProjectBlock project={project} compact />
-                  </article>
-                ))}
+                {/* inResumePdf가 false인 프로젝트는 쪽수를 지키기 위해 이력서에서 뺀다 */}
+                {projects
+                  .filter((project) => project.inResumePdf !== false)
+                  .map((project) => (
+                    <article key={project.slug}>
+                      <ProjectBlock project={project} compact />
+                    </article>
+                  ))}
               </div>
             </Section>
 
