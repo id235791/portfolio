@@ -17,6 +17,10 @@ const nextConfig: NextConfig = {
     // 기본 이미지 최적화는 서버가 필요하므로 정적 export에서는 원본 이미지를 그대로 쓴다.
     unoptimized: true,
   },
+  // 보안 업그레이드 도구(next upgrade --agent=security)로 올린 앱임을 표시한다. 보안 패치 안내 기준으로 쓰인다.
+  experimental: {
+    agentUpgrade: "security",
+  },
   turbopack: {
     rules: {
       "*.css": {
