@@ -49,13 +49,12 @@ export const experiences: ExperienceItem[] = [
   },
   {
     organization: "코리아정보보안IT아카데미",
-    period: "2019.11 - 2023.02",
+    period: "2020.08 - 2023.02",
     kind: "teaching",
-    // 2019.11~2020.07은 수강생 1:1 보습, 2020.08부터 프리랜서 전임강사로 근무
-    type: "보습강사 → 프리랜서 전임강사",
+    type: "프리랜서 · 전임강사",
     title: "풀스택 웹 애플리케이션 개발자 양성과정 강의",
     bullets: [
-      "기초·심화 과목, 백엔드·프론트엔드 개발 강의 및 수강생 1:1 보습",
+      "기초·심화 과목, 백엔드·프론트엔드 개발 강의",
       "평균 강사 만족도 4.5 / 5.0, 원내 만족도 조사 1위",
     ],
     tech: ["Java", "Spring", "React", "Oracle", "MySQL"],
@@ -68,5 +67,5 @@ export const education: EducationItem[] = [
 ];
 
 export const certifications: CertificationItem[] = [
-  { name: "정보처리기능사", date: "2021.11", issuer: "한국산업인력공단" },
+  { name: "정보처리기능사", date: "2021.10", issuer: "한국산업인력공단" },
 ];
